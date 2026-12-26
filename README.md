@@ -3,7 +3,7 @@
 Code for **"Subliminal Reinforcement Learning: hidden traits travel through a judge's scores"**
 (Keuntae Kim and Yong Suk Choi, Hanyang University).
 
-**arXiv:** [2610.41301](https://arxiv.org/abs/2610.41301)
+**arXiv:** [2610.41301](https://arxiv.org/abs/2610.41301) · **DOI:** [10.48550/arXiv.2610.41301](https://doi.org/10.48550/arXiv.2610.41301)
 
 ## Paper
 
@@ -22,6 +22,7 @@ The code and data used for the paper are tagged `v1.0` (release v1.0).
   eprint        = {2610.41301},
   archivePrefix = {arXiv},
   primaryClass  = {cs.AI},
+  doi           = {10.48550/arXiv.2610.41301},
   url           = {https://arxiv.org/abs/2610.41301}
 }
 ```
